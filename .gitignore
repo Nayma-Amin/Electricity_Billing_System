@@ -1,0 +1,9 @@
+# NetBeans build and cache folders
+nbproject/private/
+build/
+dist/
+*.class
+*.jar
+*.war
+*.log
+.DS_Store
